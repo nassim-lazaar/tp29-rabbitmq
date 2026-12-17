@@ -2,29 +2,28 @@
 
 Ce depot contient le travail realise pour le TP 29 sur RabbitMQ avec Docker, incluant la configuration de l'interface de management, la creation d'un exchange, d'une queue, le binding, ainsi que la publication et la consommation de messages.
 
-## Contenu du TP
+## Etapes realisees
 
-- Lancement du conteneur Docker RabbitMQ (image `rabbitmq:3.12.9-management`).
-- Acces a l'interface web de management (`http://localhost:15672`, identifiants par defaut `guest` / `guest`).
-- Creation d'un exchange nomme `2iteExchange`.
-- Creation d'une queue nommee `2iteQueue`.
-- Realisation du binding entre l'exchange et la queue.
-- Publication d'un message et verification de sa reception dans la queue.
-- Lecture du message (Get messages) avec le payload attendu.
+1. **Lancement de Docker** : Telechargement et execution du conteneur RabbitMQ avec l'image `rabbitmq:3.12.9-management` et les ports `15672` (web) et `5672` (AMQP).
+2. **Interface Web** : Connexion a l'interface de management via `http://localhost:15672` avec `guest / guest`.
+3. **Creation d'un Exchange** : Creation de l'exchange `2iteExchange` de type `direct`.
+4. **Creation d'une Queue** : Creation de la queue `2iteQueue`.
+5. **Binding** : Liaison de l'exchange `2iteExchange` a la queue `2iteQueue`.
+6. **Publication / Consommation** : Publication d'un message de test et recuperation du message via l'onglet *Get messages*.
 
 ## Captures d'ecran des resultats
 
-### 1. Interface Web RabbitMQ - Vue d'ensemble (Overview)
-![Overview](screenshots/overview.png)
+### 1. Page d'accueil et conteneur RabbitMQ
+![Docker et Overview](images/overview.png)
 
-### 2. Creation de l'Exchange (2iteExchange)
-![Exchange](screenshots/exchange.png)
+### 2. Creation de l'Exchange 2iteExchange
+![Exchange](images/exchange.png)
 
-### 3. Creation de la Queue (2iteQueue)
-![Queue](screenshots/queue.png)
+### 3. Creation de la Queue 2iteQueue
+![Queue](images/queue.png)
 
-### 4. Binding Exchange / Queue
-![Binding](screenshots/binding.png)
+### 4. Binding entre Exchange et Queue
+![Binding](images/binding.png)
 
 ### 5. Publication et Consommation du Message
-![Consume](screenshots/consume.png)
+![Consume](images/consume.png)
